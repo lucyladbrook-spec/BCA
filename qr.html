@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mission cards — Bengeo Climate Action</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kin.css"></head>
+<body data-page="qr"><div id="nav"></div>
+<main><section><div class="wrap"><span class="sec-eyebrow">for teachers</span><h2 class="sec-title">Mission cards</h2>
+<p class="hero-lead noprint" style="margin-top:-10px">Print a card for each mission. Children scan the QR code with the iPad camera and complete the mission on screen. Nothing is stored about individual children.</p>
+<div id="qwarn" class="qwarn noprint" role="alert" style="display:none"></div>
+<div class="box noprint"><label for="qbase">Web address of the hosted site</label><input id="qbase" placeholder="https://yourschool.example/climate/" autocomplete="off">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><div><label for="qyear">Year group</label><select id="qyear"><option value="">All years</option></select></div><div><label for="qstrand">Strand</label><select id="qstrand"><option value="">All strands</option></select></div></div>
+<div class="ctas"><button class="btn" id="qprint">Print cards</button><span class="note" id="qcount" style="align-self:center"></span></div></div>
+<div class="qcards" id="qcards"></div></div></section></main><div id="foot"></div>
+<script src="climate-data.js"></script><script src="missions-data.js"></script><script src="qr.js"></script><script src="site.js"></script><script src="missions.js"></script></body></html>
